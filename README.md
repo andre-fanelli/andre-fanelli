@@ -103,7 +103,7 @@ Atuação prática em análise de dados, integração com bancos relacionais, Bu
 
 - Microsserviços
 - Microsoft Azure
-- Google Cloud Plataform (Data Analysis)
+- Google Cloud Plataform (Foco em dados)
 - AWS
 - Arquitetura de software
 - Inteligência artificial aplicada (RAG, LLMs e agentes de IA)
