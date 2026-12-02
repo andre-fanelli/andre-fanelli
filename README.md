@@ -4,7 +4,7 @@
 
 ### Analista de Dados | Desenvolvedor Full Stack | Back-End
 
-C# · .NET · Python · React · Angular · SQL Server · PostgreSQL · Microsoft Fabric · Power BI
+C# · .NET · Python · Power BI · Microsoft Fabric · React · PostgreSQL
 
 Desenvolvimento de software, análise de dados, FinOps, automação e soluções com IA aplicada.
 
@@ -31,7 +31,7 @@ Também sou criador e mantenedor da plataforma **[AFTech](https://aftech.dev)** 
 ### Back-End
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,java,spring" alt="C#, .NET, Python, FastAPI, Java e Spring Boot"/>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,java,spring" alt="C#, .NET, Python, Java e Spring Boot"/>
 </p>
 
 - C#
@@ -46,13 +46,12 @@ Também sou criador e mantenedor da plataforma **[AFTech](https://aftech.dev)** 
 ### Front-End
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,angular,bootstrap" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS, Angular e Bootstrap"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,bootstrap" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS e Bootstrap"/>
 </p>
 
 - HTML5 e CSS3
 - JavaScript e TypeScript
 - React e Vite
-- Angular
 - Tailwind CSS
 - Bootstrap
 
