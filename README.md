@@ -180,13 +180,13 @@ Além dos projetos de desenvolvimento de software, mantenho repositórios destin
 <div align="center">
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=andre-fanelli&amp;show_icons=true&amp;hide_border=true&amp;theme=github_dark&amp;locale=pt-br"/>
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=andre-fanelli&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;locale=pt-br" alt="Estatísticas do GitHub"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=andre-fanelli&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&locale=pt-br&hide_border=false"/>
+    <<img src="https://github-readme-stats-fast.vercel.app/api?username=andre-fanelli&show_icons=true&include_all_commits=true&count_private=true&theme=dracula&locale=pt-br&hide_border=false" alt="Estatísticas do GitHub" />
   </picture>
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=andre-fanelli&amp;layout=compact&amp;hide_border=true&amp;theme=github_dark&amp;locale=pt-br"/>
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andre-fanelli&amp;layout=compact&amp;hide_border=true&amp;theme=default&amp;locale=pt-br" alt="Linguagens mais utilizadas"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs?username=andre-fanelli&locale=pt-br&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false"/>
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=andre-fanelli&locale=pt-br&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false" alt="Linguagens mais utilizadas" />
   </picture>
 
 </div>
